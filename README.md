@@ -38,3 +38,11 @@ Additionally, the following variables change the orca behavior:
 ## Inspiration
 
 Special thanks to [NickyNouse](https://scratch.mit.edu/users/NickyNouse/) whose original [whale game](https://scratch.mit.edu/projects/16795490/) on scratch inspired this project.
+
+## Status
+
+Kept in the December 2026 repo cleanup. This repo is a copy of [Hiccup246/orca-chase](https://github.com/Hiccup246/orca-chase); its license is in `LICENSE`.
+
+## Claude rules
+
+`.claude/settings.json` turns on the `workspace-standards` and `anything-apps` plugins from [claude-plugins](https://github.com/claytonsulby/claude-plugins), so Claude Code follows the same workspace rules here as in the other repos.
