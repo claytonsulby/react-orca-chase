@@ -1,0 +1,11 @@
+{
+  "extraKnownMarketplaces": {
+    "claytonsulby-plugins": {
+      "source": { "source": "github", "repo": "claytonsulby/claude-plugins" }
+    }
+  },
+  "enabledPlugins": {
+    "workspace-standards@claytonsulby-plugins": true,
+    "anything-apps@claytonsulby-plugins": true
+  }
+}
